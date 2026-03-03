@@ -1,0 +1,20 @@
+SKILL_DB = [
+    "python",
+    "java",
+    "react",
+    "node.js",
+    "express",
+    "mongodb",
+    "aws",
+    "ec2",
+    "s3",
+    "machine learning",
+    "data structures",
+    "algorithms",
+    "html",
+    "css",
+    "javascript",
+    "streamlit",
+    "nlp",
+    "asr"
+]
